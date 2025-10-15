@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block title %}首页 - 直播字幕系统{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="header">
+        <h2>欢迎使用直播字幕系统</h2>
+        <div>
+            <a href="/dashboard" class="btn btn-primary">进入控制面板</a>
+        </div>
+    </div>
+
+    <div class="grid grid-2">
+        <div class="card">
+            <h3>🚀 快速开始</h3>
+            <p>创建和管理直播字幕模板，实时叠加比分信息到视频流。</p>
+            <div style="margin-top: 1rem;">
+                <a href="/templates" class="btn btn-primary">管理模板</a>
+                <a href="/streams" class="btn btn-secondary">管理流</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>📊 系统状态</h3>
+            <div style="margin-top: 1rem;">
+                <p>Redis状态: <strong style="color: #27ae60;">{{ redis_status if redis_status else "unknown" }}</strong></p>
+                <p>服务运行中...</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>🎨 模板功能</h3>
+            <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                <li>可视化模板编辑器</li>
+                <li>实时预览效果</li>
+                <li>多种字体和样式</li>
+                <li>比分变量支持</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>📡 流处理</h3>
+            <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                <li>RTMP流输入输出</li>
+                <li>实时字幕叠加</li>
+                <li>FFmpeg集成</li>
+                <li>阿里云直播支持</li>
+            </ul>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,16 @@
+<!-- app/templates/error.html -->
+{% extends "base.html" %}
+
+{% block title %}错误 - 直播字幕系统{% endblock %}
+
+{% block content %}
+<div class="alert alert-danger">
+    <h2>❌ 错误</h2>
+    <p>{{ message }}</p>
+</div>
+
+<div style="text-align: center; margin-top: 2rem;">
+    <a href="/templates" class="btn btn-primary">返回模板管理</a>
+    <a href="/" class="btn btn-secondary">返回首页</a>
+</div>
+{% endblock %}
